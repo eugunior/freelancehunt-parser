@@ -1,0 +1,4 @@
+# Allowlisted categories (one per line)
+# Lines starting with # are ignored
+# Only works when ALLOW_LIST_MODE = True in config.py
+

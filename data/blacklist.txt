@@ -1,0 +1,4 @@
+# Blacklisted categories (one per line)
+# Lines starting with # are ignored
+Векторная графика
+Дизайн одежды

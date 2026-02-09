@@ -1,0 +1,33 @@
+# Session files
+*.session
+*.session-journal
+
+# CSV data
+*.csv
+
+# Debug files
+debug_response.html
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
